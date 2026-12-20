@@ -13,7 +13,7 @@ manifest:
       import: app/west.yml
     - name: prospector-zmk-module
       remote: prospector
-      revision: v2.2b
+      revision: v2.2.3
       path: modules/prospector-zmk-module
     - name: zmk-feature-cdc-acm-bootloader-trigger
       remote: sekigon-gonnoc
